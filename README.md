@@ -1,10 +1,16 @@
-# Telegram 群管机器人 · 操作指南
+# Telegram 群管机器人 · 入群验证、关键词过滤与防广告
 
 **简体中文** · [English](languages/en.md) · [العربية](languages/ar.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [हिन्दी](languages/hi.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [ไทย](languages/th.md) · [Türkçe](languages/tr.md) · [Tiếng Việt](languages/vi.md) · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md)
 
 为 Telegram 群组设置入群验证、欢迎语、关键词过滤和禁言。将机器人添加为群管理员后，可以在 Telegram 私聊或网页后台配置各群规则，并查看群公告投递结果。
 
 [产品官网](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+
+## 新成员能入群，验证却没有生效
+
+1. 打开 Telegram 群的管理员列表，确认机器人能限制成员。若还要移除广告，另外检查删除消息权限。
+2. 私聊机器人发送 `/admin`，在「群组管理」里按群 ID 选择测试群，打开「检查 → 检查群与权限」。确认群管理和验证都已启用。
+3. 让一个普通测试账号入群，记录验证前后能否发言。先查权限，再查规则，避免直接在正式群放宽限制。
 
 ## 如何验证防广告规则不会误伤正常发言？
 
