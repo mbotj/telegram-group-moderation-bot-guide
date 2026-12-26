@@ -22,6 +22,12 @@
 
 [查看首次配置和排查步骤](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/guides/telegram-group-moderation-bot.md)
 
+## 群管机器人误删还是没拦住广告，怎样区分？
+
+用两条只差一个测试词的消息做对照。两条都被删时，先查是否同时命中了链接或媒体规则。两条都留下时，核对测试账号是否为管理员、规则作用的群以及机器人删帖权限。
+
+[按群检查规则](https://krgbot.com/bots/community/guide#group-rule-check) · [检查反刷屏与媒体限制](https://krgbot.com/bots/community/guide#moderation) · [下载群管规则测试集](https://github.com/mbotj/krg-bot-moderation-test-cases)
+
 ## 功能介绍
 
 - 群组接入与权限检查。
