@@ -6,6 +6,8 @@
 
 [产品官网](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
+[复制新人验证提示、防广告群规和误删反馈模板](https://github.com/mbotj/krgbot-telegram-group-templates/blob/main/moderation.md)
+
 ## 新成员能入群，验证却没有生效
 
 1. 打开 Telegram 群的管理员列表，确认机器人能限制成员。若还要移除广告，另外检查删除消息权限。
