@@ -4,7 +4,7 @@
 
 Configurez des contrôles d'admission, des messages de bienvenue, des filtres de mots-clés et le muting pour les groupes Telegram. Faites du bot un administrateur de groupe, puis configurez des règles et vérifiez les livraisons d'annonces dans un chat privé ou sur le Web.
 
-[Page du produit](https://krgbot.com/intl/fr/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_fr) · [@KRGBOT](https://t.me/KRGBOT) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
+[Page du produit](https://krgbot.com/intl/fr/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_fr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
 
 ## Fonctionnalités
 

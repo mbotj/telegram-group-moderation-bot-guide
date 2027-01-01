@@ -4,7 +4,7 @@
 
 Set up admission checks, welcome messages, keyword filters and muting for Telegram groups. Make the bot a group administrator, then configure rules and check announcement deliveries in private chat or on the web.
 
-[Product page](https://krgbot.com/intl/en/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_en) · [@KRGBOT](https://t.me/KRGBOT) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
+[Product page](https://krgbot.com/intl/en/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_en) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
 
 ## Features
 

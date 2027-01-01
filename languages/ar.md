@@ -4,7 +4,7 @@
 
 إنشاء عمليات التحقق من القبول، ورسائل الترحيب، ومرشحات الكلمات الرئيسية، ووقف التشغيل للمجموعات Telegram. جعل البوت مدير مجموعة، ثم تكوين القواعد والتحقق من تسليم الإعلانات في الدردشة الخاصة أو على شبكة الإنترنت.
 
-[صفحة المنتج](https://krgbot.com/intl/ar/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_ar) · [@KRGBOT](https://t.me/KRGBOT) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
+[صفحة المنتج](https://krgbot.com/intl/ar/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_ar) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
 
 ## الميزات
 

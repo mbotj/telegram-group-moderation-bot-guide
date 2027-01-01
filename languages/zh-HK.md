@@ -4,7 +4,7 @@
 
 為 Telegram 群組設置入群驗證、歡迎語、關鍵字過濾和禁言。將機械人添加為群管理員後，可以在 Telegram 私聊或網頁後台設定各群規則，並查看群公告投遞結果。
 
-[產品網頁](https://krgbot.com/intl/zh-HK/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_zh-HK) · [@KRGBOT](https://t.me/KRGBOT) · [機械人總目錄](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-HK.md)
+[產品網頁](https://krgbot.com/intl/zh-HK/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_zh-HK) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [機械人總目錄](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-HK.md)
 
 ## 功能介紹
 

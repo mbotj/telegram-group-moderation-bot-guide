@@ -4,7 +4,7 @@
 
 Cấu hình kiểm tra nhận, thông điệp chào mừng, bộ lọc từ khóa và tắt âm thanh cho các nhóm Telegram. Làm cho bot là quản trị viên nhóm, sau đó cấu hình các quy tắc và kiểm tra việc giao nhận thông báo trong trò chuyện riêng tư hoặc trên web.
 
-[Trang sản phẩm](https://krgbot.com/intl/vi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_vi) · [@KRGBOT](https://t.me/KRGBOT) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
+[Trang sản phẩm](https://krgbot.com/intl/vi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_vi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
 
 ## Tính năng
 

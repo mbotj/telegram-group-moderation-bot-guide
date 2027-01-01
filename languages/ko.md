@@ -4,7 +4,7 @@
 
 Telegram 그룹에 대한 입학 검사, 환영 메시지, 키워드 필터 및 음소거를 설정합니다. 봇을 그룹 관리자로 설정한 다음 규칙을 구성하고 비공개 채팅 또는 웹에서 발표 전달을 확인하십시오.
 
-[제품 페이지](https://krgbot.com/intl/ko/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_ko) · [@KRGBOT](https://t.me/KRGBOT) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
+[제품 페이지](https://krgbot.com/intl/ko/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_ko) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
 
 ## 주요 기능
 

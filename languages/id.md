@@ -4,7 +4,7 @@
 
 Tetapkan periksa masuk, pesan selamat datang, filter kata kunci dan muting untuk kelompok Telegram. Buat bot sebagai administrator kelompok, kemudian konfigur aturan dan periksa pengiriman pengumuman dalam obrolan pribadi atau di web.
 
-[Halaman produk](https://krgbot.com/intl/id/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_id) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
+[Halaman produk](https://krgbot.com/intl/id/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_id) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
 
 ## Fitur
 

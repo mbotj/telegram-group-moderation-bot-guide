@@ -4,7 +4,7 @@
 
 Telegram समूहों के लिए प्रवेश जाँच, स्वागत संदेश, कीवर्ड फ़िल्टर तथा मौटिंग सेटअप करें. बॉट को एक समूह प्रशासक बनाएँ, फिर नियमों को कॉन्फ़िगर करें और निजी चैट या वेब पर अधिसूचना वितरणों को जाँचें.
 
-[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_hi) · [@KRGBOT](https://t.me/KRGBOT) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
+[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_hi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
 
 ## सुविधाएँ
 

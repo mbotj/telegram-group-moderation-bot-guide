@@ -4,7 +4,7 @@
 
 为 Telegram 群组设置入群验证、欢迎语、关键词过滤和禁言。将机器人添加为群管理员后，可以在 Telegram 私聊或网页后台配置各群规则，并查看群公告投递结果。
 
-[产品官网](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+[产品官网](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_zh-CN) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
 **如何防广告又不误删？** [在线查看关键词规则检查](https://krgbot.com/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_field_guide&utm_content=group-moderation#group-rule-check) · [下载速查手册，见第 3 页](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)
 

@@ -4,7 +4,7 @@
 
 ตั้งค่าการตรวจสอบการเข้าร่วม, ข้อความต้อนรับ, ตัวกรองคำสำคัญ และปิดเสียงสำหรับกลุ่ม Telegram ทำให้บอตเป็นผู้ดูแลกลุ่ม จากนั้นปรับแต่งกฎ และตรวจสอบการส่งข้อความแจ้งเตือนในชุมนุมส่วนตัว หรือบนเว็บ
 
-[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_th) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
+[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=community_th) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
 
 ## ฟีเจอร์
 
